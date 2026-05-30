@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.gradle/
+out/
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+.env
+.env.*
+!*.env.example
+backend/.gradle/
+backend/build/
+frontend/node_modules/
+frontend/dist/
