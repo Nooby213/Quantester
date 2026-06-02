@@ -1,9 +1,9 @@
 INSERT INTO watchlist_items(symbol, name, market, created_at)
 VALUES
-('TQQQ', 'ProShares UltraPro QQQ', 'NASDAQ'),
-('QQQ', 'Invesco QQQ Trust', 'NASDAQ'),
-('SPY', 'SPDR S&P 500 ETF Trust', 'NYSEARCA'),
-('NVDA', 'NVIDIA Corporation', 'NASDAQ');
+('TQQQ', 'ProShares UltraPro QQQ', 'NASDAQ', SYSUTCDATETIME()),
+('QQQ', 'Invesco QQQ Trust', 'NASDAQ', SYSUTCDATETIME()),
+('SPY', 'SPDR S&P 500 ETF Trust', 'NYSEARCA', SYSUTCDATETIME()),
+('NVDA', 'NVIDIA Corporation', 'NASDAQ', SYSUTCDATETIME());
 
 INSERT INTO daily_prices(symbol, trade_date, open_price, high_price, low_price, close_price, volume)
 VALUES
